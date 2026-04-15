@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Asig Store</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header>
+    <h1>Asig Store</h1>
+    <nav>
+        <a href="index.html" class="active">Home</a>
+        <a href="about.html">About</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="search-cart">
+        <input type="text" placeholder="Search products...">
+        <span class="cart">🛒</span>
+    </div>
+    <div class="nav-right">
+
+    <span id="clock">00:00:00</span>
+
+    <button id="dark-toggle" onclick="toggleDarkMode()">🌙</button>
+
+</div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+
+    <div class="hero-content">
+
+        <h1>Welcome to Asig Store</h1>
+
+        <p>Discover the best deals on quality products at unbeatable prices</p>
+
+        <div class="hero-buttons">
+            <button onclick="scrollToProducts()">Shop Now</button>
+            <button onclick="location.href='about.html'">Learn More</button>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PRODUCTS -->
+<section class="products">
+    <div class="product-container">
+
+    <div class="product-card">
+        <img src="assets/pexels-mario-mota-235376087-14935011.jpg" alt="Product 1">
+        <h3>Wireless Headphones</h3>
+        <p class="price">$20</p>
+        <button>Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+        <img src="assets/smart watch.PNG" alt="Product 2">
+        <h3>Smart Watch</h3>
+        <p class="price">$35</p>
+        <button>Add to Cart</button>
+    </div>
+
+</div>
+</section>
+
+<!-- CATEGORY -->
+<section class="categories">
+
+    <div class="category-container">
+
+        <div class="category-card">
+            <div class="icon">💻</div>
+            <h3>Electronics</h3>
+        </div>
+
+        <div class="category-card">
+            <div class="icon">👕</div>
+            <h3>Clothing</h3>
+        </div>
+
+        <div class="category-card">
+            <div class="icon">👜</div>
+            <h3>Accessories</h3>
+        </div>
+
+    </div>
+</section>
+
+<!-- FEATURES -->
+<section class="features">
+    <h2>Why Choose Us?</h2>
+
+    <div class="feature-container">
+
+        <div class="feature-card">
+            <div class="icon">🚚</div>
+            <h3>Fast Delivery</h3>
+            <p>Quick and reliable delivery services</p>
+        </div>
+
+        <div class="feature-card">
+            <div class="icon">🔒</div>
+            <h3>Secure Payment</h3>
+            <p>Safe and trusted payment methods</p>
+        </div>
+
+        <div class="feature-card">
+            <div class="icon">⭐</div>
+            <h3>Quality Products</h3>
+            <p>We provide only the best products</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- NEWSLETTER -->
+<section class="newsletter">
+
+    <h2>Stay Updated</h2>
+    <p>Subscribe to get the latest deals and offers</p>
+
+    <div class="newsletter-box">
+        <input type="email" id="newsletter-email" placeholder="Enter your email">
+        <button onclick="subscribe()">Subscribe</button>
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <!-- Brand -->
+        <div class="footer-section">
+            <h2>Asig Store</h2>
+            <p>Your trusted shop for quality products at the best prices.</p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-section">
+            <h3>Quick Links</h3>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+        <!-- Categories -->
+        <div class="footer-section">
+            <h3>Categories</h3>
+            <p>Electronics</p>
+            <p>Clothing</p>
+            <p>Accessories</p>
+        </div>
+
+        <!-- Contact -->
+        <div class="footer-section">
+            <h3>Contact</h3>
+            <p>Email: info@asigstore.com</p>
+            <p>Phone: +250 798 769 614</p>
+            <p>Kigali, Rwanda</p>
+        </div>
+
+    </div>
+
+    <!-- Bottom -->
+    <div class="footer-bottom">
+        <p>© 2026 Asig Store | All Rights Reserved</p>
+    </div>
+
+</footer>
+</body>
+</html>
